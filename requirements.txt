@@ -1,0 +1,10 @@
+requests
+pandas
+numpy
+beautifulsoup4
+lxml
+python-dateutil
+rapidfuzz
+selenium
+pyyaml
+tqdm

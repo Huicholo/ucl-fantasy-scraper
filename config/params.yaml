@@ -1,0 +1,11 @@
+num_matches_per_player: 10
+sofascore_base_url: "https://api.sofascore.com"
+fotmob_base_url: "https://www.fotmob.com" # placeholder
+data_paths:
+raw: "data/raw"
+processed: "data/processed"
+final: "data/final"
+weights:
+rating_sofa: 0.5
+rating_fotmob: 0.4
+consistency: 0.1
